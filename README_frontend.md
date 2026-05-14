@@ -56,16 +56,16 @@ The backend starts on `http://localhost:8085` by default.
 
 ## Configuration
 
-The backend URL is set via an environment variable. If you don't set one, it falls back to `http://localhost:8085/api`.
+The backend URL is set via an environment variable. If you don't set one, it falls back to `http://localhost:8087/api`.
 
 **Option 1 — inline:**
 ```bash
-REACT_APP_API_URL=http://localhost:8085/api npm start
+REACT_APP_API_URL=http://localhost:8087/api npm start
 ```
 
 **Option 2 — `.env.local` file** (recommended, so you don't have to type it every time):
 ```
-REACT_APP_API_URL=http://localhost:8085/api
+REACT_APP_API_URL=http://localhost:8087/api
 ```
 
 Create that file in the project root and it'll be picked up automatically on `npm start`.
