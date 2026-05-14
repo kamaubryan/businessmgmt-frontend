@@ -1,13 +1,158 @@
+html, body, #root {
+  height: 100%;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Roboto',
+    'Helvetica Neue', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: #f8fafc;
+  color: #0f172a;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Reusable utility classes — we replaced Tailwind with these */
+.app-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-min-h-screen {
+  min-height: 100vh;
+}
+
+.app-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.app-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.app-stat-card {
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  border: 1px solid #e5e7eb;
+  background: #fff;
+}
+
+.app-login-bg {
+  min-height: 100vh;
+  background: radial-gradient(1200px 600px at 0% 0%, #dcfce7 0%, transparent 60%),
+              radial-gradient(900px 500px at 100% 100%, #bbf7d0 0%, transparent 60%),
+              linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.app-login-card {
+  width: 100%;
+  max-width: 980px;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+  border: 1px solid #e5e7eb;
+}
+
+.app-login-brand {
+  background: linear-gradient(135deg, #16a34a 0%, #047857 100%);
+  color: #fff;
+  padding: 48px 36px;
+  min-height: 100%;
+}
+
+.app-login-form {
+  padding: 36px;
+}
+
+.app-logo-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #16a34a 0%, #047857 100%);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.4);
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  gap: 12px;
+}
+
+.app-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+.app-content {
+  padding: 24px 16px;
+  background: #f8fafc;
+  min-height: calc(100vh - 64px);
+}
+
+@media (min-width: 768px) {
+  .app-header { padding: 0 24px; }
+  .app-content { padding: 32px 24px; }
+}
+
+.app-empty {
+  padding: 48px 16px;
+  text-align: center;
+  color: #64748b;
+}
+
+.app-table-wrap .ant-table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.app-stat-grid {
+  margin-bottom: 24px;
+}
+
+/* Reduce AntD menu padding on small screens */
+@media (max-width: 767px) {
+  .app-desktop-only { display: none !important; }
+}
+@media (min-width: 768px) {
+  .app-mobile-only { display: none !important; }
+}
+
+/* Pill-style status tags */
+.status-pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
